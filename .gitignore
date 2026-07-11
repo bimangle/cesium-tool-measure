@@ -1,0 +1,8 @@
+# npm dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Visual Studio local settings
+.vs/

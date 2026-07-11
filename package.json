@@ -1,0 +1,27 @@
+{
+  "name": "@bimangle/cesium-tool-measure",
+  "version": "1.0.0",
+  "description": "A Cesium plugin providing coordinate picking and distance measurement tools.",
+  "main": "dist/cesium-tool-measure.js",
+  "module": "src/cesium-tool-measure.js",
+  "scripts": {
+    "build": "rollup -c",
+    "prepare": "npm run build"
+  },
+  "keywords": ["cesium", "measure", "distance", "coordinate", "3dtiles", "bimangle"],
+  "author": "BimAngle",
+  "license": "MIT",
+  "publishConfig": { "access": "public" },
+  "dependencies": {
+    "@bimangle/cesium-ui": "file:../cesium-ui"
+  },
+  "peerDependencies": {
+    "cesium": "^1.110.0"
+  },
+  "devDependencies": {
+    "@rollup/plugin-commonjs": "^22.0.2",
+    "@rollup/plugin-node-resolve": "^13.3.0",
+    "rollup": "^2.79.2"
+  },
+  "files": ["dist", "src", "LICENSE", "README.md"]
+}
