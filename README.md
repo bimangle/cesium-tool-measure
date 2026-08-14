@@ -394,6 +394,19 @@ npm run build
 
 ---
 
+## Changelog / 变更记录
+
+See [CHANGELOG.md](./CHANGELOG.md) for the full history.  
+完整变更历史请参阅 [CHANGELOG.md](./CHANGELOG.md)。
+
+### v1.0.1
+- **Fix** 两点距离工具：点击第一个点后按 `Esc` 取消，遗留的点 A 标记现在会被正确清除 / Distance tool: orphaned point-A pin is now correctly removed when cancelling via `Esc` or switching tools
+
+### v1.0.0
+- Initial release / 初始发布
+
+---
+
 ## License / 许可证
 
 MIT © BimAngle

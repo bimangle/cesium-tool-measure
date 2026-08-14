@@ -1,6 +1,6 @@
 /*!
- * @bimangle/cesium-tool-measure v1.0.0
- * Copyright 2025 BimAngle. All rights reserved.
+ * @bimangle/cesium-tool-measure v1.0.1
+ * Copyright 2017-2026 BimAngle. All rights reserved.
  * License: MIT
  */
 'use strict';
@@ -749,6 +749,10 @@ class ToolMeasure {
     _cancelCurrentTool() {
         // Remove preview entities
         this._clearPreview();
+        // Remove the temporary point-A pin if it was placed but measurement not completed
+        if (this._distP1 && this._distP1._pinEntity) {
+            this._viewer.entities.remove(this._distP1._pinEntity);
+        }
         this._distP1 = null;
     }
 

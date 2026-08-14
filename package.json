@@ -1,6 +1,6 @@
 {
   "name": "@bimangle/cesium-tool-measure",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A Cesium plugin providing coordinate picking and distance measurement tools.",
   "main": "dist/cesium-tool-measure.js",
   "module": "src/cesium-tool-measure.js",
@@ -23,5 +23,5 @@
     "@rollup/plugin-node-resolve": "^13.3.0",
     "rollup": "^2.79.2"
   },
-  "files": ["dist", "src", "LICENSE", "README.md"]
+  "files": ["dist", "src", "LICENSE", "README.md", "CHANGELOG.md"]
 }
